@@ -1,0 +1,10 @@
+
+{
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "description": "Alpha Date: A premium Christian dating app featuring AI spiritual icebreakers, faith-centric matching, and a vibrant swiping experience.",
+  "name": "App"
+}
